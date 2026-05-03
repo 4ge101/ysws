@@ -1,0 +1,12 @@
+.about { background: var(--dark); color: var(--white); }
+.about h2, .about .section-title { color: var(--yellow); }
+.about p { font-size: 1.05rem; line-height: 1.7; color: #ccc; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.value-card { background: #2a2a3e; border-color: #444; color: var(--white); }
+.value-card:hover { background: #333350; }
+.value-emoji { font-size: 2rem; display: block; margin-bottom: 8px; }
+.value-card h3 { font-family: var(--font-title); color: var(--yellow); margin-bottom: 8px; font-size: 1.1rem; }
+.value-card p { font-size: 0.9rem; color: #aaa; }
+@media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
+@media (max-width: 480px) { .about-values { grid-template-columns: 1fr; } }

@@ -1,0 +1,9 @@
+.projects { background: #f0e8d8; }
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
+.project-card { border-left: 6px solid var(--accent); display: flex; flex-direction: column; gap: 10px; }
+.project-emoji { font-size: 2.5rem; filter: drop-shadow(2px 2px 0 rgba(0,0,0,0.15)); }
+.project-title { font-size: 1.2rem; }
+.project-desc { font-size: 0.95rem; color: #555; line-height: 1.5; flex: 1; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.project-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+.project-author { font-size: 0.82rem; color: #888; font-weight: 700; }

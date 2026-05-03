@@ -1,0 +1,7 @@
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
+.contact-info { display: flex; flex-direction: column; gap: 16px; }
+.contact-item { display: flex; align-items: center; gap: 16px; padding: 16px; }
+.contact-form .form-group { margin-bottom: 16px; }
+.contact-thanks { text-align: center; padding: 48px; background: var(--white); border: 3px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-lg); }
+.contact-thanks h3 { font-size: 1.8rem; color: var(--green); margin: 12px 0 8px; }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }

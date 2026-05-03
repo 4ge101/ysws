@@ -1,0 +1,16 @@
+.members { background: #e8f4fd; }
+.members-controls { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 32px; align-items: center; }
+.search-input {
+  flex: 1; min-width: 220px; padding: 12px 16px;
+  font-family: var(--font-body); font-size: 1rem; font-weight: 600;
+  border: 3px solid var(--border); border-radius: var(--radius-sm);
+  box-shadow: var(--shadow); outline: none; background: var(--white);
+}
+.search-input:focus { border-color: var(--blue); box-shadow: 4px 4px 0 var(--blue); }
+.role-filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.members-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.member-card { display: flex; align-items: center; gap: 12px; padding: 16px; }
+.member-avatar { font-size: 2.2rem; flex-shrink: 0; }
+.member-info { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.member-name { font-family: var(--font-title); font-size: 1rem; }
+.member-skills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
